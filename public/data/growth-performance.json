@@ -1,0 +1,109 @@
+{
+  "collectedAt": "2026-12-21",
+  "period": "2026-11",
+  "source": "https://vaneform.com/e/omnichat-ai",
+  "crosscheck": "https://www.similarweb.com/website/omnichat.ai/",
+  "kind": "external estimate",
+  "months": [
+    {
+      "period": "2026-10",
+      "visits": 374120,
+      "mom": 143.53
+    },
+    {
+      "period": "2026-11",
+      "visits": 420510,
+      "mom": 12.4
+    }
+  ],
+  "channels": [
+    [
+      "Direct",
+      "직접",
+      62.8
+    ],
+    [
+      "Social",
+      "소셜",
+      13.2
+    ],
+    [
+      "Search",
+      "검색",
+      11
+    ],
+    [
+      "Referrals",
+      "추천",
+      6.7
+    ],
+    [
+      "Display",
+      "디스플레이",
+      3
+    ],
+    [
+      "Email",
+      "이메일",
+      1.6
+    ],
+    [
+      "Paid search",
+      "유료 검색",
+      1.2
+    ],
+    [
+      "Generative AI",
+      "생성형 AI",
+      0.4
+    ],
+    [
+      "Affiliate",
+      "제휴",
+      0
+    ]
+  ],
+  "countries": [
+    [
+      "Taiwan",
+      "대만",
+      57.9
+    ],
+    [
+      "Singapore",
+      "싱가포르",
+      13.4
+    ],
+    [
+      "United States",
+      "미국",
+      3.8
+    ],
+    [
+      "Malaysia",
+      "말레이시아",
+      3.8
+    ],
+    [
+      "Hong Kong",
+      "홍콩",
+      3.4
+    ],
+    [
+      "Others",
+      "기타",
+      17.7
+    ]
+  ],
+  "engagement": {
+    "durationSeconds": 75,
+    "pagesPerVisit": 2.21,
+    "bounceRate": 24.08
+  },
+  "funnelSource": "https://www.tryomni.chat/careers/product-manager",
+  "terms": "https://www.omnichat.ai/pricing/",
+  "semrush": {
+    "status": "unavailable",
+    "url": "https://www.semrush.com/website/omnichat.ai/overview/"
+  }
+}

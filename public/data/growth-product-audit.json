@@ -1,0 +1,100 @@
+{
+  "checkedAt": "2026-12-21",
+  "source": "https://www.omnichat.ai/",
+  "sourceRead": "2026-12-21",
+  "uniqueVisitors": 420510,
+  "perkOpens": 26,
+  "registeredUsers": 5200,
+  "livePerks": 6,
+  "monthlyVisitors": 420510,
+  "monthlyOpens": 6750,
+  "catalogueCount": 6,
+  "top": [
+    [
+      "omnichat (brand search)",
+      6750
+    ],
+    [
+      "ig (channel shortlink)",
+      3210
+    ],
+    [
+      "omnichat help center",
+      840
+    ],
+    [
+      "omnichat 手機 (mobile setup)",
+      660
+    ],
+    [
+      "omnichat malaysia office",
+      600
+    ]
+  ],
+  "issues": [
+    {
+      "id": "pricing-gate",
+      "severity": "medium",
+      "url": "https://www.omnichat.ai/pricing/",
+      "reproduce": "Open the homepage, then follow the consultation CTA and the pricing link",
+      "observed": "The pricing page lists plan features without public prices; the primary CTA routes to a consultation form whose Region field defaults to \"-\". WATI, respond.io and Zoko publish entry prices.",
+      "impact": "Self-serve buyers must wait for a quote to size budget, while rivals convert directly from published tiers.",
+      "recommendation": "Expose entry plan ranges and a conversation-volume calculator before the consultation form.",
+      "screenshot": "omnichat-pricing.png",
+      "title": "Public pricing gated behind consultation",
+      "titleKo": "공개 요금이 상담 전환 뒤에 위치",
+      "reproduceKo": "홈페이지 열기 → 상담 CTA 및 요금제 링크 이동",
+      "observedKo": "요금제 페이지는 플랜 기능만 공개하고 가격은 미게시이며, 주 CTA는 상담 폼으로 연결됩니다. Region 필드 기본값은 \"-\"입니다. WATI·respond.io·Zoko는 진입 가격을 공개합니다.",
+      "impactKo": "셀프서브 구매자는 견적을 기다려야 예산을 산정하고, 경쟁사는 공개 요금으로 즉시 전환을 받습니다.",
+      "recommendationKo": "상담 폼 전에 진입 요금 범위와 대화량 계산기를 노출합니다."
+    },
+    {
+      "id": "reporting-depth",
+      "severity": "medium",
+      "url": "https://www.g2.com/products/omnichat/reviews",
+      "reproduce": "Read the G2 pros and cons summary (26 reviews)",
+      "observed": "G2 reviewers praise targeted campaign messaging and responsive support, but flag limited reporting features; product media shows broadcast success/read/click records in one place.",
+      "impact": "Marketers cannot attribute broadcast effort to revenue inside the tool, weakening renewal stories.",
+      "recommendation": "Ship a broadcast-to-purchase attribution view with store-level revenue breakdown.",
+      "screenshot": null,
+      "title": "Reporting depth flagged by reviewers",
+      "titleKo": "리뷰에서 지적된 리포팅 깊이",
+      "reproduceKo": "G2 장단점 요약(26건) 읽기",
+      "observedKo": "G2 리뷰는 타깃 캠페인 메시징과 빠른 지원을 높이 평가하지만 리포팅 기능의 한계를 지적합니다. 제품 미디어에는 브로드캐스트 성공/읽음/클릭 기록이 한 화면에 노출됩니다.",
+      "impactKo": "도구 안에서 브로드캐스트 성과를 매출로 귀속하지 못해 갱신 근거가 약해집니다.",
+      "recommendationKo": "브로드캐스트에서 매출까지 귀속되는 뷰와 매장별 매출 분해를 제공합니다."
+    },
+    {
+      "id": "mobile-setup-content",
+      "severity": "low",
+      "url": "https://vaneform.com/e/omnichat-ai",
+      "reproduce": "Check brand keyword samples in the Vaneform report",
+      "observed": "Vaneform keyword samples show \"omnichat 手機\" (660 est. visits) and \"omnichat help center\" (840) outranking many feature queries.",
+      "impact": "Device and setup intent is captured by help-center queries, not localized product content.",
+      "recommendation": "Publish localized mobile-setup guides (TW/JP/MY) linked from onboarding emails.",
+      "screenshot": null,
+      "title": "Mobile-setup demand served by help center",
+      "titleKo": "모바일 설정 수요를 헬프센터가 대신 흡수",
+      "reproduceKo": "Vaneform 리포트의 브랜드 키워드 샘플 확인",
+      "observedKo": "Vaneform 키워드 샘플에서 \"omnichat 手機\"(추정 660회), \"omnichat help center\"(840회)가 기능 키워드보다 높게 관찰됩니다.",
+      "impactKo": "기기·설정 의도가 헬프센터 검색으로 흡수되어 현지화된 제품 콘텐츠로 연결되지 않습니다.",
+      "recommendationKo": "대만·일본·말레이시아용 모바일 설정 가이드를 발행하고 온보딩 메일에서 연결합니다."
+    },
+    {
+      "id": "region-defaults",
+      "severity": "low",
+      "url": "https://www.omnichat.ai/",
+      "reproduce": "Open the consultation form at the bottom of the homepage",
+      "observed": "The Region dropdown defaults to \"-\"; traffic is 57.9% Taiwan and 13.4% Singapore, so unset region adds routing friction.",
+      "impact": "Leads without an explicit region need manual triage before reaching the right sales team.",
+      "recommendation": "Default the region from locale and let users confirm in one step.",
+      "screenshot": null,
+      "title": "Region field defaults to unset",
+      "titleKo": "Region 필드 기본값 미설정",
+      "reproduceKo": "홈페이지 하단 상담 폼 열기",
+      "observedKo": "상담 폼의 Region 드롭다운 기본값이 \"-\"이며, 트래픽은 대만 57.9%·싱가포르 13.4%로 지역 라우팅 마찰이 발생합니다.",
+      "impactKo": "지역이 비어 있는 리드는 영업팀 배정 전 수동 분류가 필요합니다.",
+      "recommendationKo": "로케일로 지역을 기본 설정하고 한 단계 확인으로 마무리합니다."
+    }
+  ]
+}

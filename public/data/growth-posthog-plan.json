@@ -1,0 +1,130 @@
+{
+  "status": "Proposed measurement design; no internal analytics access",
+  "source": "https://www.tryomni.chat/careers/product-manager",
+  "identity": "Anonymous distinct_id before demo request; identify after verified business signup; never send chat content, customer PII or payment data. Deduplicate server events by conversation_id/order_id; respect WhatsApp/Meta policy consent and mask session recordings.",
+  "events": [
+    [
+      "landing_view",
+      "First visible landing per session",
+      "client",
+      "locale,device,region,utm_source,utm_medium,utm_campaign,experiment_variant"
+    ],
+    [
+      "capability_view",
+      "Solution section enters viewport",
+      "client",
+      "solution_id,section"
+    ],
+    [
+      "conversation_started",
+      "First inbound conversation per visitor per channel",
+      "server",
+      "channel(whatsapp,line,instagram,messenger,wechat,livechat),business_id; no chat content"
+    ],
+    [
+      "demo_requested",
+      "Consultation form submitted",
+      "server",
+      "region,company_size,channel_interest"
+    ],
+    [
+      "pilot_activated",
+      "Pilot workspace activated",
+      "server",
+      "channels_connected,integration(shopify,shopline,hubspot,salesforce,whatsapp_api)"
+    ],
+    [
+      "broadcast_sent",
+      "Broadcast dispatched",
+      "server",
+      "campaign_id,channel,segment_size_bucket"
+    ],
+    [
+      "broadcast_read",
+      "Broadcast read receipt",
+      "server",
+      "campaign_id,channel"
+    ],
+    [
+      "broadcast_click",
+      "Broadcast CTA clicked",
+      "server",
+      "campaign_id,cta_id"
+    ],
+    [
+      "catalog_view",
+      "WhatsApp/LINE catalog opened",
+      "server",
+      "catalog_id,channel"
+    ],
+    [
+      "cart_add",
+      "Item added to in-chat cart",
+      "server",
+      "catalog_id,channel"
+    ],
+    [
+      "checkout_completed",
+      "In-chat checkout completed",
+      "server",
+      "order_id,order_value_bucket,currency"
+    ],
+    [
+      "agent_handoff",
+      "AI agent escalates to a human teammate",
+      "server",
+      "intent_bucket,channel,wait_bucket"
+    ],
+    [
+      "contract_signed",
+      "Paid contract signed",
+      "server",
+      "plan_tier,billing_region,seats_bucket"
+    ]
+  ],
+  "funnels": [
+    {
+      "name": "Acquisition",
+      "steps": [
+        "landing_view",
+        "capability_view",
+        "demo_requested",
+        "pilot_activated"
+      ],
+      "window": "14 days; unique visitors, cohort by first exposure and region"
+    },
+    {
+      "name": "Conversational commerce",
+      "steps": [
+        "conversation_started",
+        "catalog_view",
+        "cart_add",
+        "checkout_completed"
+      ],
+      "window": "30 days; cohort by first inbound channel"
+    },
+    {
+      "name": "Broadcast revenue",
+      "steps": [
+        "broadcast_sent",
+        "broadcast_read",
+        "broadcast_click",
+        "checkout_completed"
+      ],
+      "window": "7 days after send; cohort by campaign and segment"
+    }
+  ],
+  "guardrails": "Never weaken WhatsApp/Meta messaging-policy consent; never message users without opt-in; mask customer names, phone numbers and chat transcripts in tools; report refund and policy-rejection rates alongside conversion.",
+  "experiments": [
+    {
+      "name": "Public pricing vs consultation gate",
+      "decision": "Informed demo-request rate and demo-to-pilot rate must improve without raising unqualified demo volume",
+      "stop": "14 days per variant; stop early on support-complaint increase"
+    },
+    {
+      "name": "Broadcast-to-revenue attribution view",
+      "decision": "Renewal conversations citing the attribution view; no change in opt-out rate",
+      "stop": "One campaign cycle per segment; halt if opt-out rises"
+    }
+  ]
+}

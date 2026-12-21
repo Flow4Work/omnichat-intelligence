@@ -1,0 +1,764 @@
+{
+  "checkedAt": "2026-12-21",
+  "brandLogos": {
+    "getaiperks": "/reviews-assets/logos/getaiperks.ico",
+    "wati": "/reviews-assets/logos/wati.png",
+    "respondio": "/reviews-assets/logos/respondio.png",
+    "sleekflow": "/reviews-assets/logos/sleekflow.png",
+    "aisensy": "/reviews-assets/logos/aisensy.png",
+    "trengo": "/reviews-assets/logos/trengo.png",
+    "chatfuel": "/reviews-assets/logos/chatfuel.png",
+    "zoko": "/reviews-assets/logos/zoko.png",
+    "verloop": "/reviews-assets/logos/verloop.png",
+    "yellowai": "/reviews-assets/logos/yellowai.png",
+    "gallabox": "/reviews-assets/logos/gallabox.png"
+  },
+  "ratings": [
+    {
+      "companyId": "getaiperks",
+      "company": "Omnichat",
+      "platform": "G2",
+      "rating": 4.5,
+      "reviewCount": 26,
+      "url": "https://www.g2.com/products/omnichat/reviews",
+      "collectedAt": "2026-12-21",
+      "distribution": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 10,
+        "5": 16
+      }
+    }
+  ],
+  "competitorRatings": [
+    {
+      "companyId": "respondio",
+      "company": "respond.io",
+      "platform": "G2",
+      "rating": 4.8,
+      "reviewCount": 577,
+      "url": "https://www.g2.com/products/respond-io/reviews",
+      "collectedAt": "2026-12-21"
+    },
+    {
+      "companyId": "wati",
+      "company": "WATI",
+      "platform": "G2",
+      "rating": 4.6,
+      "reviewCount": 523,
+      "url": "https://www.g2.com/products/wati/reviews",
+      "collectedAt": "2026-12-21"
+    },
+    {
+      "companyId": "sleekflow",
+      "company": "SleekFlow",
+      "platform": "G2",
+      "rating": 4.6,
+      "reviewCount": 206,
+      "url": "https://www.g2.com/products/sleekflow/reviews",
+      "collectedAt": "2026-12-21"
+    },
+    {
+      "companyId": "trengo",
+      "company": "Trengo",
+      "platform": "G2",
+      "rating": 4.3,
+      "reviewCount": 246,
+      "url": "https://www.g2.com/products/trengo/reviews",
+      "collectedAt": "2026-12-21"
+    },
+    {
+      "companyId": "aisensy",
+      "company": "AiSensy",
+      "platform": "G2",
+      "rating": 4.4,
+      "reviewCount": 147,
+      "url": "https://www.g2.com/products/aisensy/reviews",
+      "collectedAt": "2026-12-21"
+    },
+    {
+      "companyId": "chatfuel",
+      "company": "Chatfuel",
+      "platform": "G2",
+      "rating": 4.4,
+      "reviewCount": 45,
+      "url": "https://www.g2.com/products/chatfuel/reviews",
+      "collectedAt": "2026-12-21"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "g2-wati-0418",
+      "companyId": "getaiperks",
+      "company": "Omnichat",
+      "platform": "G2",
+      "rating": 4,
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Great solution for online commerce pain-points",
+      "titleI18n": [
+        "Great solution for online commerce pain-points",
+        "온라인 커머스 문제를 잘 풀어주는 솔루션"
+      ],
+      "summary": [
+        "Retail reviewer describes Omnichat as a strong fit for online commerce pain-points.",
+        "리테일 리뷰어가 온라인 커머스 문제에 잘 맞는 솔루션 평가."
+      ],
+      "text": "Retail reviewer describes Omnichat as a strong fit for online commerce pain-points.",
+      "topic": "commerce",
+      "actions": [
+        [
+          "Amplify the strength into onboarding",
+          "강점을 온보딩 경험으로 확대"
+        ],
+        [
+          "Document the praised behavior as a guided first-run step for new workspaces. A/B: current onboarding vs guided step. Randomize new pilot workspaces; minimum 14 days.",
+          "호평 요소를 신규 워크스페이스 첫 실행 단계로 제공. A/B: 기존 온보딩 vs 가이드 단계. 신규 파일럿 워크스페이스 무작위 배정, 최소 14일."
+        ],
+        [
+          "Pilot activation; time-to-first-broadcast",
+          "파일럿 활성화율, 첫 브로드캐스트까지 시간"
+        ]
+      ],
+      "url": "https://www.g2.com/products/omnichat/reviews",
+      "listingUrl": "https://www.g2.com/products/omnichat/reviews",
+      "collectedAt": "2026-12-21",
+      "dateBasis": "published",
+      "date": "2024-04-18"
+    },
+    {
+      "id": "g2-fs-1016",
+      "companyId": "getaiperks",
+      "company": "Omnichat",
+      "platform": "G2",
+      "rating": 5,
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "The CSM has been truly exceptional—quick to respond, incredibly helpful",
+      "titleI18n": [
+        "The CSM has been truly exceptional—quick to respond, incredibly helpful",
+        "CSM 응대가 탁월함. 빠르고 실질적인 도움"
+      ],
+      "summary": [
+        "Mid-market financial-services reviewer praises exceptional, fast customer success support.",
+        "중견 금융 리뷰어가 빠르고 실질적인 고객 성공 지원을 높이 평가."
+      ],
+      "text": "Mid-market financial-services reviewer praises exceptional, fast customer success support.",
+      "topic": "support",
+      "actions": [
+        [
+          "Turn CSM speed into an onboarding SLA",
+          "CSM 응대 속도를 온보딩 SLA로 전환"
+        ],
+        [
+          "Publish first-response and setup SLAs on the demo flow. A/B: standard demo flow vs flow with published SLA. Randomize demo-request sessions; minimum 14 days.",
+          "데모 플로우에 최초 응대·셋업 SLA 공개. A/B: 기존 데모 플로우 vs SLA 공개 플로우. 데모 요청 세션 무작위 배정, 최소 14일."
+        ],
+        [
+          "Demo-request rate; demo-to-pilot; time-to-first-broadcast",
+          "데모 요청률, 데모→파일럿, 첫 브로드캐스트까지 시간"
+        ]
+      ],
+      "url": "https://www.g2.com/products/omnichat/reviews",
+      "listingUrl": "https://www.g2.com/products/omnichat/reviews",
+      "collectedAt": "2026-12-21",
+      "dateBasis": "published",
+      "date": "2024-10-16"
+    },
+    {
+      "id": "g2-vc-1116",
+      "companyId": "getaiperks",
+      "company": "Omnichat",
+      "platform": "G2",
+      "rating": 3.5,
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Exceptional Communication Solution",
+      "titleI18n": [
+        "Exceptional Communication Solution",
+        "탁월한 커뮤니케이션 솔루션"
+      ],
+      "summary": [
+        "Small-business reviewer rates the communication solution 3.5/5 overall.",
+        "소기업 리뷰어가 커뮤니케이션 솔루션에 3.5/5 평가."
+      ],
+      "text": "Small-business reviewer rates the communication solution 3.5/5 overall.",
+      "topic": "inbox",
+      "actions": [
+        [
+          "Amplify the strength into onboarding",
+          "강점을 온보딩 경험으로 확대"
+        ],
+        [
+          "Document the praised behavior as a guided first-run step for new workspaces. A/B: current onboarding vs guided step. Randomize new pilot workspaces; minimum 14 days.",
+          "호평 요소를 신규 워크스페이스 첫 실행 단계로 제공. A/B: 기존 온보딩 vs 가이드 단계. 신규 파일럿 워크스페이스 무작위 배정, 최소 14일."
+        ],
+        [
+          "Pilot activation; time-to-first-broadcast",
+          "파일럿 활성화율, 첫 브로드캐스트까지 시간"
+        ]
+      ],
+      "url": "https://www.g2.com/products/omnichat/reviews",
+      "listingUrl": "https://www.g2.com/products/omnichat/reviews",
+      "collectedAt": "2026-12-21",
+      "dateBasis": "published",
+      "date": "2023-11-16"
+    },
+    {
+      "id": "g2-rt-1109",
+      "companyId": "getaiperks",
+      "company": "Omnichat",
+      "platform": "G2",
+      "rating": 5,
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "A recommended and powerful tool for maximizing customers' communication efficiency",
+      "titleI18n": [
+        "A recommended and powerful tool for maximizing customers' communication efficiency",
+        "고객 커뮤니케이션 효율 극대화에 추천"
+      ],
+      "summary": [
+        "Retail mid-market reviewer recommends it for maximizing communication efficiency.",
+        "리테일 중견 리뷰어가 커뮤니케이션 효율화에 추천."
+      ],
+      "text": "Retail mid-market reviewer recommends it for maximizing communication efficiency.",
+      "topic": "efficiency",
+      "actions": [
+        [
+          "Amplify the strength into onboarding",
+          "강점을 온보딩 경험으로 확대"
+        ],
+        [
+          "Document the praised behavior as a guided first-run step for new workspaces. A/B: current onboarding vs guided step. Randomize new pilot workspaces; minimum 14 days.",
+          "호평 요소를 신규 워크스페이스 첫 실행 단계로 제공. A/B: 기존 온보딩 vs 가이드 단계. 신규 파일럿 워크스페이스 무작위 배정, 최소 14일."
+        ],
+        [
+          "Pilot activation; time-to-first-broadcast",
+          "파일럿 활성화율, 첫 브로드캐스트까지 시간"
+        ]
+      ],
+      "url": "https://www.g2.com/products/omnichat/reviews",
+      "listingUrl": "https://www.g2.com/products/omnichat/reviews",
+      "collectedAt": "2026-12-21",
+      "dateBasis": "published",
+      "date": "2023-11-09"
+    },
+    {
+      "id": "g2-el-1116",
+      "companyId": "getaiperks",
+      "company": "Omnichat",
+      "platform": "G2",
+      "rating": 5,
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Seamless and User-Friendly Experience",
+      "titleI18n": [
+        "Seamless and User-Friendly Experience",
+        "매끄럽고 사용하기 쉬운 경험"
+      ],
+      "summary": [
+        "Small-business reviewer highlights a seamless, user-friendly experience.",
+        "소기업 리뷰어가 매끄러운 사용성을 평가."
+      ],
+      "text": "Small-business reviewer highlights a seamless, user-friendly experience.",
+      "topic": "onboarding",
+      "actions": [
+        [
+          "Amplify the strength into onboarding",
+          "강점을 온보딩 경험으로 확대"
+        ],
+        [
+          "Document the praised behavior as a guided first-run step for new workspaces. A/B: current onboarding vs guided step. Randomize new pilot workspaces; minimum 14 days.",
+          "호평 요소를 신규 워크스페이스 첫 실행 단계로 제공. A/B: 기존 온보딩 vs 가이드 단계. 신규 파일럿 워크스페이스 무작위 배정, 최소 14일."
+        ],
+        [
+          "Pilot activation; time-to-first-broadcast",
+          "파일럿 활성화율, 첫 브로드캐스트까지 시간"
+        ]
+      ],
+      "url": "https://www.g2.com/products/omnichat/reviews",
+      "listingUrl": "https://www.g2.com/products/omnichat/reviews",
+      "collectedAt": "2026-12-21",
+      "dateBasis": "published",
+      "date": "2023-11-16"
+    },
+    {
+      "id": "g2-hw-1107",
+      "companyId": "getaiperks",
+      "company": "Omnichat",
+      "platform": "G2",
+      "rating": 5,
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Omnichat is a powerful and reliable tool that effectively integrates all client communications",
+      "titleI18n": [
+        "Omnichat is a powerful and reliable tool that effectively integrates all client communications",
+        "모든 고객 커뮤니케이션을 통합하는 강력한 도구"
+      ],
+      "summary": [
+        "Health and wellness reviewer praises reliable integration of client communications.",
+        "웰니스 리뷰어가 안정적인 통합 인박스를 평가."
+      ],
+      "text": "Health and wellness reviewer praises reliable integration of client communications.",
+      "topic": "integration",
+      "actions": [
+        [
+          "Amplify the strength into onboarding",
+          "강점을 온보딩 경험으로 확대"
+        ],
+        [
+          "Document the praised behavior as a guided first-run step for new workspaces. A/B: current onboarding vs guided step. Randomize new pilot workspaces; minimum 14 days.",
+          "호평 요소를 신규 워크스페이스 첫 실행 단계로 제공. A/B: 기존 온보딩 vs 가이드 단계. 신규 파일럿 워크스페이스 무작위 배정, 최소 14일."
+        ],
+        [
+          "Pilot activation; time-to-first-broadcast",
+          "파일럿 활성화율, 첫 브로드캐스트까지 시간"
+        ]
+      ],
+      "url": "https://www.g2.com/products/omnichat/reviews",
+      "listingUrl": "https://www.g2.com/products/omnichat/reviews",
+      "collectedAt": "2026-12-21",
+      "dateBasis": "published",
+      "date": "2023-11-07"
+    },
+    {
+      "id": "g2-mn-1031",
+      "companyId": "getaiperks",
+      "company": "Omnichat",
+      "platform": "G2",
+      "rating": 5,
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "This app is incredibly user-friendly and account manager is supportive.",
+      "titleI18n": [
+        "This app is incredibly user-friendly and account manager is supportive.",
+        "사용성이 좋고 어카운트 매니저 지원이 충실"
+      ],
+      "summary": [
+        "Mid-market reviewer cites user-friendliness and supportive account management.",
+        "중견 리뷰어가 사용성과 AM 지원을 평가."
+      ],
+      "text": "Mid-market reviewer cites user-friendliness and supportive account management.",
+      "topic": "support",
+      "actions": [
+        [
+          "Turn CSM speed into an onboarding SLA",
+          "CSM 응대 속도를 온보딩 SLA로 전환"
+        ],
+        [
+          "Publish first-response and setup SLAs on the demo flow. A/B: standard demo flow vs flow with published SLA. Randomize demo-request sessions; minimum 14 days.",
+          "데모 플로우에 최초 응대·셋업 SLA 공개. A/B: 기존 데모 플로우 vs SLA 공개 플로우. 데모 요청 세션 무작위 배정, 최소 14일."
+        ],
+        [
+          "Demo-request rate; demo-to-pilot; time-to-first-broadcast",
+          "데모 요청률, 데모→파일럿, 첫 브로드캐스트까지 시간"
+        ]
+      ],
+      "url": "https://www.g2.com/products/omnichat/reviews",
+      "listingUrl": "https://www.g2.com/products/omnichat/reviews",
+      "collectedAt": "2026-12-21",
+      "dateBasis": "published",
+      "date": "2023-10-31"
+    },
+    {
+      "id": "g2-ll-1116",
+      "companyId": "getaiperks",
+      "company": "Omnichat",
+      "platform": "G2",
+      "rating": 5,
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Efficiently Manage Communication Channels Across Multiple Sites with Omnichat",
+      "titleI18n": [
+        "Efficiently Manage Communication Channels Across Multiple Sites with Omnichat",
+        "여러 사이트의 채널을 효율적으로 관리"
+      ],
+      "summary": [
+        "Small-business reviewer uses it to manage channels across multiple sites.",
+        "소기업 리뷰어가 다중 사이트 채널 운영에 사용."
+      ],
+      "text": "Small-business reviewer uses it to manage channels across multiple sites.",
+      "topic": "multisite",
+      "actions": [
+        [
+          "Amplify the strength into onboarding",
+          "강점을 온보딩 경험으로 확대"
+        ],
+        [
+          "Document the praised behavior as a guided first-run step for new workspaces. A/B: current onboarding vs guided step. Randomize new pilot workspaces; minimum 14 days.",
+          "호평 요소를 신규 워크스페이스 첫 실행 단계로 제공. A/B: 기존 온보딩 vs 가이드 단계. 신규 파일럿 워크스페이스 무작위 배정, 최소 14일."
+        ],
+        [
+          "Pilot activation; time-to-first-broadcast",
+          "파일럿 활성화율, 첫 브로드캐스트까지 시간"
+        ]
+      ],
+      "url": "https://www.g2.com/products/omnichat/reviews",
+      "listingUrl": "https://www.g2.com/products/omnichat/reviews",
+      "collectedAt": "2026-12-21",
+      "dateBasis": "published",
+      "date": "2023-11-16"
+    },
+    {
+      "id": "g2-ed-0626",
+      "companyId": "getaiperks",
+      "company": "Omnichat",
+      "platform": "G2",
+      "rating": 5,
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "I can reach a large number of participants by just doing one broadcast, very time effective.",
+      "titleI18n": [
+        "I can reach a large number of participants by just doing one broadcast, very time effective.",
+        "브로드캐스트 한 번으로 다수 도달, 시간 절약"
+      ],
+      "summary": [
+        "Enterprise education reviewer values one broadcast reaching many participants.",
+        "엔터프라이즈 교육 리뷰어가 브로드캐스트 도달 효율을 평가."
+      ],
+      "text": "Enterprise education reviewer values one broadcast reaching many participants.",
+      "topic": "broadcast",
+      "actions": [
+        [
+          "Package one-broadcast reach as a template",
+          "원 브로드캐스트 도달을 템플릿으로 패키징"
+        ],
+        [
+          "Ship prebuilt broadcast templates for enterprise onboarding. A/B: blank broadcast composer vs template picker. Randomize new enterprise workspaces; minimum 28 days.",
+          "엔터프라이즈 온보딩용 브로드캐스트 템플릿 제공. A/B: 빈 작성기 vs 템플릿 선택. 신규 엔터프라이즈 워크스페이스 무작위 배정, 최소 28일."
+        ],
+        [
+          "Time-to-first-broadcast; broadcast-read rate",
+          "첫 브로드캐스트까지 시간, 브로드캐스트 읽음률"
+        ]
+      ],
+      "url": "https://www.g2.com/products/omnichat/reviews",
+      "listingUrl": "https://www.g2.com/products/omnichat/reviews",
+      "collectedAt": "2026-12-21",
+      "dateBasis": "published",
+      "date": "2024-06-26"
+    },
+    {
+      "id": "g2-jy-0225",
+      "companyId": "getaiperks",
+      "company": "Omnichat",
+      "platform": "G2",
+      "rating": 5,
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Customer Support",
+      "titleI18n": [
+        "Customer Support",
+        "고객 지원"
+      ],
+      "summary": [
+        "Small-business reviewer centers the review on customer support quality.",
+        "소기업 리뷰어가 고객 지원 품질을 평가."
+      ],
+      "text": "Small-business reviewer centers the review on customer support quality.",
+      "topic": "support",
+      "actions": [
+        [
+          "Turn CSM speed into an onboarding SLA",
+          "CSM 응대 속도를 온보딩 SLA로 전환"
+        ],
+        [
+          "Publish first-response and setup SLAs on the demo flow. A/B: standard demo flow vs flow with published SLA. Randomize demo-request sessions; minimum 14 days.",
+          "데모 플로우에 최초 응대·셋업 SLA 공개. A/B: 기존 데모 플로우 vs SLA 공개 플로우. 데모 요청 세션 무작위 배정, 최소 14일."
+        ],
+        [
+          "Demo-request rate; demo-to-pilot; time-to-first-broadcast",
+          "데모 요청률, 데모→파일럿, 첫 브로드캐스트까지 시간"
+        ]
+      ],
+      "url": "https://www.g2.com/products/omnichat/reviews",
+      "listingUrl": "https://www.g2.com/products/omnichat/reviews",
+      "collectedAt": "2026-12-21",
+      "dateBasis": "published",
+      "date": "2024-02-25"
+    }
+  ],
+  "competitorReviews": [
+    {
+      "id": "g2-rd-1128a",
+      "companyId": "respondio",
+      "company": "respond.io",
+      "platform": "G2",
+      "rating": 5,
+      "date": "2026-11-28",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Agile customer management, though chat assignment needs improvement",
+      "titleI18n": [
+        "Agile customer management, though chat assignment needs improvement",
+        "민첩한 고객 관리, 채팅 배정은 개선 여지"
+      ],
+      "summary": [
+        "Reviewer values agile management but wants better chat assignment.",
+        "리뷰어가 민첩한 관리는 높이 평가하나 채팅 배정 개선을 요구."
+      ],
+      "text": "Reviewer values agile management but wants better chat assignment.",
+      "topic": "routing",
+      "actions": [
+        [
+          "Expose chat-assignment rules",
+          "채팅 배정 규칙 가시화"
+        ],
+        [
+          "A: current round-robin assignment; B: explicit skills/region rules with override. Randomize multi-agent pilot accounts; minimum 14 days.",
+          "A: 현행 라운드로빈 / B: 스킬·지역 규칙과 재배정 노출. 다중 상담사 파일럿 계정 무작위 배정, 최소 14일."
+        ],
+        [
+          "First-response time; reassignment rate; CSAT",
+          "최초 응답 시간, 재배정률, CSAT"
+        ]
+      ],
+      "url": "https://www.g2.com/products/respond-io/reviews",
+      "listingUrl": "https://www.g2.com/products/respond-io/reviews",
+      "collectedAt": "2026-12-21",
+      "dateBasis": "published"
+    },
+    {
+      "id": "g2-rd-1103",
+      "companyId": "respondio",
+      "company": "respond.io",
+      "platform": "G2",
+      "rating": 4.5,
+      "date": "2026-11-03",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Great Platform for Managing Customer Conversations, but Pricing Could Be Better",
+      "titleI18n": [
+        "Great Platform for Managing Customer Conversations, but Pricing Could Be Better",
+        "대화 관리는 훌륭, 가격은 아쉬움"
+      ],
+      "summary": [
+        "Reviewer finds pricing could be better on respond.io.",
+        "respond.io 가격 경쟁력에 아쉬움 표시."
+      ],
+      "text": "Reviewer finds pricing could be better on respond.io.",
+      "topic": "pricing",
+      "actions": [
+        [
+          "Test transparent entry pricing",
+          "진입 요금 공개 실험"
+        ],
+        [
+          "A: current consultation-gated pricing; B: published entry tiers with a conversation-volume calculator before the form. Randomize pricing-page visitors; minimum 14 days.",
+          "A: 상담 게이트 유지 / B: 공개 진행 요금제와 대화량 계산기를 폼 앞에 노출. 요금제 페이지 방문자 무작위 배정, 최소 14일."
+        ],
+        [
+          "Demo-request rate; demo-to-pilot rate; unqualified-demo rate",
+          "데모 요청률, 데모→파일럿 전환율, 무자격 데모 비율"
+        ]
+      ],
+      "url": "https://www.g2.com/products/respond-io/reviews",
+      "listingUrl": "https://www.g2.com/products/respond-io/reviews",
+      "collectedAt": "2026-12-21",
+      "dateBasis": "published"
+    },
+    {
+      "id": "g2-sf-0425",
+      "companyId": "sleekflow",
+      "company": "SleekFlow",
+      "platform": "G2",
+      "rating": 4.5,
+      "date": "2026-04-25",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Streamlined Multi-Branch Communication with Minor Broadcast Challenges",
+      "titleI18n": [
+        "Streamlined Multi-Branch Communication with Minor Broadcast Challenges",
+        "다지점 커뮤니케이션은 매끈, 브로드캐스트는 소소한 제약"
+      ],
+      "summary": [
+        "Reviewer reports minor broadcast challenges with multi-branch communication.",
+        "다지점 운영 중 브로드캐스트 소소한 제약 보고."
+      ],
+      "text": "Reviewer reports minor broadcast challenges with multi-branch communication.",
+      "topic": "broadcast",
+      "actions": [
+        [
+          "Ship broadcast-to-revenue attribution",
+          "브로드캐스트→매출 귀속 뷰 제공"
+        ],
+        [
+          "A: current campaign records; B: attribution view tying broadcasts to checkout_completed orders. Randomize pilot accounts; one campaign cycle minimum.",
+          "A: 기존 캠페인 기록 / B: 브로드캐스트를 주문에 귀속하는 뷰. 파일럿 계정 무작위 배정, 캠페인 1사이클 이상."
+        ],
+        [
+          "Attribution-view adoption; renewal citing view; opt-out rate",
+          "귀속 뷰 사용률, 뷰 인용 갱신, 수신 거부율"
+        ]
+      ],
+      "url": "https://www.g2.com/products/sleekflow/reviews",
+      "listingUrl": "https://www.g2.com/products/sleekflow/reviews",
+      "collectedAt": "2026-12-21",
+      "dateBasis": "published"
+    },
+    {
+      "id": "g2-as-1027",
+      "companyId": "aisensy",
+      "company": "AiSensy",
+      "platform": "G2",
+      "rating": 5,
+      "date": "2026-10-27",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Easy WhatsApp Automation, with Room to Improve Reporting",
+      "titleI18n": [
+        "Easy WhatsApp Automation, with Room to Improve Reporting",
+        "자동화는 쉬움, 리포팅은 개선 여지"
+      ],
+      "summary": [
+        "Reviewer asks for improved reporting on top of easy WhatsApp automation.",
+        "쉬운 자동화 위에 리포팅 개선 요구."
+      ],
+      "text": "Reviewer asks for improved reporting on top of easy WhatsApp automation.",
+      "topic": "reporting",
+      "actions": [
+        [
+          "Ship broadcast-to-revenue attribution",
+          "브로드캐스트→매출 귀속 뷰 제공"
+        ],
+        [
+          "A: current campaign records; B: attribution view tying broadcasts to checkout_completed orders. Randomize pilot accounts; one campaign cycle minimum.",
+          "A: 기존 캠페인 기록 / B: 브로드캐스트를 주문에 귀속하는 뷰. 파일럿 계정 무작위 배정, 캠페인 1사이클 이상."
+        ],
+        [
+          "Attribution-view adoption; renewal citing view; opt-out rate",
+          "귀속 뷰 사용률, 뷰 인용 갱신, 수신 거부율"
+        ]
+      ],
+      "url": "https://www.g2.com/products/aisensy/reviews",
+      "listingUrl": "https://www.g2.com/products/aisensy/reviews",
+      "collectedAt": "2026-12-21",
+      "dateBasis": "published"
+    },
+    {
+      "id": "g2-tr-0428",
+      "companyId": "trengo",
+      "company": "Trengo",
+      "platform": "G2",
+      "rating": 3,
+      "date": "2026-04-28",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Easy to Use and Onboard, but Customer Support Can Be Inconsistent",
+      "titleI18n": [
+        "Easy to Use and Onboard, but Customer Support Can Be Inconsistent",
+        "온보딩은 쉽지만 지원 일관성 아쉬움"
+      ],
+      "summary": [
+        "Reviewer rates 3/5 citing inconsistent customer support.",
+        "지원 일관성 문제로 3/5 평가."
+      ],
+      "text": "Reviewer rates 3/5 citing inconsistent customer support.",
+      "topic": "support",
+      "actions": [
+        [
+          "Amplify the strength into onboarding",
+          "강점을 온보딩 경험으로 확대"
+        ],
+        [
+          "Document the praised behavior as a guided first-run step for new workspaces. A/B: current onboarding vs guided step. Randomize new pilot workspaces; minimum 14 days.",
+          "호평 요소를 신규 워크스페이스 첫 실행 단계로 제공. A/B: 기존 온보딩 vs 가이드 단계. 신규 파일럿 워크스페이스 무작위 배정, 최소 14일."
+        ],
+        [
+          "Pilot activation; time-to-first-broadcast",
+          "파일럿 활성화율, 첫 브로드캐스트까지 시간"
+        ]
+      ],
+      "url": "https://www.g2.com/products/trengo/reviews",
+      "listingUrl": "https://www.g2.com/products/trengo/reviews",
+      "collectedAt": "2026-12-21",
+      "dateBasis": "published"
+    },
+    {
+      "id": "g2-cf-1011a",
+      "companyId": "chatfuel",
+      "company": "Chatfuel",
+      "platform": "G2",
+      "rating": 3.5,
+      "date": "2022-10-11",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Helpful, Easy To Use Tool!",
+      "titleI18n": [
+        "Helpful, Easy To Use Tool!",
+        "유용하고 쓰기 쉬운 도구"
+      ],
+      "summary": [
+        "Reviewer rates 3.5/5 for an easy-to-use chatbot tool.",
+        "챗봇 도구 사용성에 3.5/5 평가."
+      ],
+      "text": "Reviewer rates 3.5/5 for an easy-to-use chatbot tool.",
+      "topic": "builder",
+      "actions": [
+        [
+          "Amplify the strength into onboarding",
+          "강점을 온보딩 경험으로 확대"
+        ],
+        [
+          "Document the praised behavior as a guided first-run step for new workspaces. A/B: current onboarding vs guided step. Randomize new pilot workspaces; minimum 14 days.",
+          "호평 요소를 신규 워크스페이스 첫 실행 단계로 제공. A/B: 기존 온보딩 vs 가이드 단계. 신규 파일럿 워크스페이스 무작위 배정, 최소 14일."
+        ],
+        [
+          "Pilot activation; time-to-first-broadcast",
+          "파일럿 활성화율, 첫 브로드캐스트까지 시간"
+        ]
+      ],
+      "url": "https://www.g2.com/products/chatfuel/reviews",
+      "listingUrl": "https://www.g2.com/products/chatfuel/reviews",
+      "collectedAt": "2026-12-21",
+      "dateBasis": "published"
+    }
+  ],
+  "competitorCoverage": {
+    "method": "Targeted sample of comparable chat-commerce platforms on G2; public rating shown independently of the sample. Category ratings rarely drop below 3 stars, so differentiation signals come from 3-4 star themes.",
+    "checkedAt": "2026-12-21",
+    "pages": [
+      {
+        "id": "respondio",
+        "page": 1,
+        "n": 2
+      },
+      {
+        "id": "sleekflow",
+        "page": 1,
+        "n": 1
+      },
+      {
+        "id": "aisensy",
+        "page": 1,
+        "n": 1
+      },
+      {
+        "id": "trengo",
+        "page": 1,
+        "n": 2
+      },
+      {
+        "id": "chatfuel",
+        "page": 1,
+        "n": 1
+      }
+    ]
+  },
+  "officialSources": [
+    {
+      "url": "https://www.omnichat.ai/pricing/",
+      "type": "official pricing"
+    },
+    {
+      "url": "https://www.g2.com/products/omnichat/reviews",
+      "type": "public review profile"
+    },
+    {
+      "url": "https://www.tryomni.chat/careers/product-manager",
+      "type": "job description"
+    }
+  ],
+  "feedback": []
+}

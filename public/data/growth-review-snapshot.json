@@ -1,0 +1,163 @@
+{
+  "checkedAt": "2026-12-21",
+  "ratings": [
+    {
+      "companyId": "getaiperks",
+      "company": "Omnichat",
+      "platform": "G2",
+      "rating": 4.5,
+      "reviewCount": 26,
+      "url": "https://www.g2.com/products/omnichat/reviews",
+      "collectedAt": "2026-12-21",
+      "distribution": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 10,
+        "5": 16
+      }
+    }
+  ],
+  "reviews": [
+    {
+      "id": "g2-wati-0418",
+      "topic": "commerce",
+      "url": "https://www.g2.com/products/omnichat/reviews",
+      "rating": 4,
+      "titleI18n": [
+        "Great solution for online commerce pain-points",
+        "온라인 커머스 문제를 잘 풀어주는 솔루션"
+      ],
+      "summary": [
+        "Retail reviewer describes Omnichat as a strong fit for online commerce pain-points.",
+        "리테일 리뷰어가 온라인 커머스 문제에 잘 맞는 솔루션 평가."
+      ]
+    },
+    {
+      "id": "g2-fs-1016",
+      "topic": "support",
+      "url": "https://www.g2.com/products/omnichat/reviews",
+      "rating": 5,
+      "titleI18n": [
+        "The CSM has been truly exceptional—quick to respond, incredibly helpful",
+        "CSM 응대가 탁월함. 빠르고 실질적인 도움"
+      ],
+      "summary": [
+        "Mid-market financial-services reviewer praises exceptional, fast customer success support.",
+        "중견 금융 리뷰어가 빠르고 실질적인 고객 성공 지원을 높이 평가."
+      ]
+    },
+    {
+      "id": "g2-vc-1116",
+      "topic": "inbox",
+      "url": "https://www.g2.com/products/omnichat/reviews",
+      "rating": 3.5,
+      "titleI18n": [
+        "Exceptional Communication Solution",
+        "탁월한 커뮤니케이션 솔루션"
+      ],
+      "summary": [
+        "Small-business reviewer rates the communication solution 3.5/5 overall.",
+        "소기업 리뷰어가 커뮤니케이션 솔루션에 3.5/5 평가."
+      ]
+    },
+    {
+      "id": "g2-rt-1109",
+      "topic": "efficiency",
+      "url": "https://www.g2.com/products/omnichat/reviews",
+      "rating": 5,
+      "titleI18n": [
+        "A recommended and powerful tool for maximizing customers' communication efficiency",
+        "고객 커뮤니케이션 효율 극대화에 추천"
+      ],
+      "summary": [
+        "Retail mid-market reviewer recommends it for maximizing communication efficiency.",
+        "리테일 중견 리뷰어가 커뮤니케이션 효율화에 추천."
+      ]
+    },
+    {
+      "id": "g2-el-1116",
+      "topic": "onboarding",
+      "url": "https://www.g2.com/products/omnichat/reviews",
+      "rating": 5,
+      "titleI18n": [
+        "Seamless and User-Friendly Experience",
+        "매끄럽고 사용하기 쉬운 경험"
+      ],
+      "summary": [
+        "Small-business reviewer highlights a seamless, user-friendly experience.",
+        "소기업 리뷰어가 매끄러운 사용성을 평가."
+      ]
+    },
+    {
+      "id": "g2-hw-1107",
+      "topic": "integration",
+      "url": "https://www.g2.com/products/omnichat/reviews",
+      "rating": 5,
+      "titleI18n": [
+        "Omnichat is a powerful and reliable tool that effectively integrates all client communications",
+        "모든 고객 커뮤니케이션을 통합하는 강력한 도구"
+      ],
+      "summary": [
+        "Health and wellness reviewer praises reliable integration of client communications.",
+        "웰니스 리뷰어가 안정적인 통합 인박스를 평가."
+      ]
+    },
+    {
+      "id": "g2-mn-1031",
+      "topic": "support",
+      "url": "https://www.g2.com/products/omnichat/reviews",
+      "rating": 5,
+      "titleI18n": [
+        "This app is incredibly user-friendly and account manager is supportive.",
+        "사용성이 좋고 어카운트 매니저 지원이 충실"
+      ],
+      "summary": [
+        "Mid-market reviewer cites user-friendliness and supportive account management.",
+        "중견 리뷰어가 사용성과 AM 지원을 평가."
+      ]
+    },
+    {
+      "id": "g2-ll-1116",
+      "topic": "multisite",
+      "url": "https://www.g2.com/products/omnichat/reviews",
+      "rating": 5,
+      "titleI18n": [
+        "Efficiently Manage Communication Channels Across Multiple Sites with Omnichat",
+        "여러 사이트의 채널을 효율적으로 관리"
+      ],
+      "summary": [
+        "Small-business reviewer uses it to manage channels across multiple sites.",
+        "소기업 리뷰어가 다중 사이트 채널 운영에 사용."
+      ]
+    },
+    {
+      "id": "g2-ed-0626",
+      "topic": "broadcast",
+      "url": "https://www.g2.com/products/omnichat/reviews",
+      "rating": 5,
+      "titleI18n": [
+        "I can reach a large number of participants by just doing one broadcast, very time effective.",
+        "브로드캐스트 한 번으로 다수 도달, 시간 절약"
+      ],
+      "summary": [
+        "Enterprise education reviewer values one broadcast reaching many participants.",
+        "엔터프라이즈 교육 리뷰어가 브로드캐스트 도달 효율을 평가."
+      ]
+    },
+    {
+      "id": "g2-jy-0225",
+      "topic": "support",
+      "url": "https://www.g2.com/products/omnichat/reviews",
+      "rating": 5,
+      "titleI18n": [
+        "Customer Support",
+        "고객 지원"
+      ],
+      "summary": [
+        "Small-business reviewer centers the review on customer support quality.",
+        "소기업 리뷰어가 고객 지원 품질을 평가."
+      ]
+    }
+  ]
+}

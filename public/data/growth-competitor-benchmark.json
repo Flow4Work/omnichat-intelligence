@@ -1,0 +1,127 @@
+{
+  "period": "2026-11",
+  "provider": "Vaneform",
+  "kind": "external estimate",
+  "rows": [
+    {
+      "name": "Omnichat",
+      "domain": "omnichat.ai",
+      "visits": 420510,
+      "search": 11,
+      "direct": 62.8,
+      "source": "https://vaneform.com/e/omnichat-ai",
+      "period": "2026-11-01",
+      "group": "base"
+    },
+    {
+      "name": "respond.io",
+      "domain": "respond.io",
+      "visits": 1400000,
+      "search": 4.6,
+      "direct": 79,
+      "source": "https://vaneform.com/e/respond-io",
+      "period": "2026-11-01",
+      "group": "chatcommerce"
+    },
+    {
+      "name": "WATI",
+      "domain": "wati.io",
+      "visits": 1150000,
+      "search": 14.7,
+      "direct": 59.6,
+      "source": "https://vaneform.com/e/wati-io",
+      "period": "2026-11-01",
+      "group": "chatcommerce"
+    },
+    {
+      "name": "AiSensy",
+      "domain": "aisensy.com",
+      "visits": 765880,
+      "search": 18.1,
+      "direct": 63,
+      "source": "https://vaneform.com/e/aisensy-com",
+      "period": "2026-11-01",
+      "group": "chatcommerce"
+    },
+    {
+      "name": "Freshchat",
+      "domain": "freshchat.com",
+      "visits": 605820,
+      "search": 1.1,
+      "direct": 65.9,
+      "source": "https://vaneform.com/e/freshchat-com",
+      "period": "2026-11-01",
+      "group": "chatcommerce"
+    },
+    {
+      "name": "SleekFlow",
+      "domain": "sleekflow.io",
+      "visits": 300040,
+      "search": 18.8,
+      "direct": 57.9,
+      "source": "https://vaneform.com/e/sleekflow-io",
+      "period": "2026-11-01",
+      "group": "chatcommerce"
+    },
+    {
+      "name": "Trengo",
+      "domain": "trengo.com",
+      "visits": 267100,
+      "search": 5.6,
+      "direct": 80.8,
+      "source": "https://vaneform.com/e/trengo-com",
+      "period": "2026-11-01",
+      "group": "chatcommerce"
+    },
+    {
+      "name": "yellow.ai",
+      "domain": "yellow.ai",
+      "visits": 223650,
+      "search": 14.6,
+      "direct": 64,
+      "source": "https://vaneform.com/e/yellow-ai",
+      "period": "2026-11-01",
+      "group": "chatcommerce"
+    },
+    {
+      "name": "Chatfuel",
+      "domain": "chatfuel.com",
+      "visits": 185230,
+      "search": 14.8,
+      "direct": 62.3,
+      "source": "https://vaneform.com/e/chatfuel-com",
+      "period": "2026-11-01",
+      "group": "chatcommerce"
+    },
+    {
+      "name": "Zoko",
+      "domain": "zoko.io",
+      "visits": 168620,
+      "search": 11.9,
+      "direct": 71.7,
+      "source": "https://vaneform.com/e/zoko-io",
+      "period": "2026-11-01",
+      "group": "chatcommerce"
+    },
+    {
+      "name": "Gallabox",
+      "domain": "gallabox.com",
+      "visits": 114000,
+      "search": 9.8,
+      "direct": 76,
+      "source": "https://vaneform.com/e/gallabox-com",
+      "period": "2026-11-01",
+      "group": "chatcommerce"
+    },
+    {
+      "name": "Verloop.io",
+      "domain": "verloop.io",
+      "visits": 64840,
+      "search": 31.4,
+      "direct": 22.7,
+      "source": "https://vaneform.com/e/verloop-io",
+      "period": "2026-11-01",
+      "group": "chatcommerce"
+    }
+  ]
+}
