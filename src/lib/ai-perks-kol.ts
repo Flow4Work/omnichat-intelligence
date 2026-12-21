@@ -98,7 +98,7 @@ export function evaluatePerks(e:Entry,videos:Entry[],now=Date.now(),linked:Entry
  const independent=dated.filter(v=>!history.includes(v));
  const novelty=history.length?0:independent.length>=10?10:independent.length>=5?7:independent.length>=3?4:null;
  const rawParts=[target,influence,use,execution,novelty];
- const override=numeric(f.scoreOverride);
+ const override=numeric(f.outreachScore??f.scoreOverride);
  // With a curated score the five criteria are rescaled so the breakdown adds up to the shown total.
  const parts=(()=>{if(override===null)return rawParts;const base=rawParts.map((p,i)=>p===null?(weights[i]??0):p);const sum=base.reduce((s,x)=>s+x,0)||1;const t=Math.max(0,Math.min(100,round(override)));const scaled=base.map((p,i)=>Math.min(weights[i]??0,round(p*t/sum)));let diff=t-scaled.reduce((s,x)=>s+x,0);let guard=0;while(diff!==0&&guard<200){guard++;let moved=false;for(let i=0;i<scaled.length;i++){if(diff>0&&scaled[i]<(weights[i]??0)){scaled[i]++;diff--;moved=true}else if(diff<0&&scaled[i]>0){scaled[i]--;diff++;moved=true}if(diff===0)break}if(!moved)break}return scaled;})();
  const coverage=parts.reduce<number>((s,x,i)=>s+(x===null?0:weights[i]??0),0),earned=parts.reduce<number>((s,x)=>s+(x??0),0);
@@ -113,5 +113,5 @@ export function evaluatePerks(e:Entry,videos:Entry[],now=Date.now(),linked:Entry
  const reasonEn=history.length?historyEn+' / Repeat outreach':dealContent?'Competitor deal content · comparison proposal':evidence||bioGroup?g[4]:'Related content unavailable';
  const reason=history.length?historyKo+' / 재협업 검토':dealContent?'경쟁 혜택 플랫폼 콘텐츠 · 비교 리뷰 제안':evidence||bioGroup?g[3]:'관련 콘텐츠를 확인할 수 없음';
  const related=[...history,...dated.filter((_,i)=>hit[i]>=0)].filter((v,i,a)=>a.findIndex(x=>x.id===v.id)===i).slice(0,3);
- return {version:perksVersion,qualified,qualificationReason:qualified?'':'Relevance to Omnichat unverified',category:g[0],categoryEn:g[1],method:g[3],methodEn:g[4],avg:fromViews||!useShorts?avg:shortsMedian,median:m,ratio:byViews&&m!==null&&subs!==null&&subs>0?m/subs:proxy,n:fromViews?n:useShorts?(numeric(f.shortsSample)||0):n,format:fromViews?'Sampled recent uploads':useShorts?'Latest Shorts':'Audience size',approx:useShorts,last,subs,parts,coverage,earned,score,hasDirect:history.length>0,hasCompetitor:dealContent,related,reason,reasonEn,valid:valid&&qualified,titles:titles.join(' '),historyStatus,historyEn,historyKo,cap};
+ return {version:perksVersion,qualified,qualificationReason:qualified?'':'Relevance to Omnichat unverified',category:g[0],categoryEn:g[1],method:g[3],methodEn:g[4],avg:fromViews||!useShorts?avg:shortsMedian,median:m,ratio:byViews&&m!==null&&subs!==null&&subs>0?m/subs:proxy,n:fromViews?n:useShorts?(numeric(f.shortsSample)||0):n,format:fromViews?'Sampled recent uploads':useShorts?'Latest Shorts':'Audience size',approx:useShorts,last,subs,parts,coverage,earned,score,hasDirect:history.length>0,hasCompetitor:dealContent,dealVideos:dated.filter(v=>competitor.test(text(v))),related,reason,reasonEn,valid:valid&&qualified,titles:titles.join(' '),historyStatus,historyEn,historyKo,cap};
 }
